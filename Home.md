@@ -14,3 +14,4 @@ I have added some extra futures to the firmware as well:
 - Switch your TOS roms (optional + extra hardware)
 - Switch between mono and stereo sound (optional + extra hardware)
 
+> **_WARNING:_ For this project you will need a desolder tool and some solder experience! All modifications that you make to your computer are at your own risk!**
