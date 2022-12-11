@@ -12,15 +12,15 @@
 
 ### for the custom pcb:
 - The custom pcb
-- a 500 ohm potentiometer
-- a double row headers bended 90 degrees
+- 1 500 ohm potentiometer
+- 1 double row headers bended 90 degrees
 
 ### for the YM2149 upgrade board 
 - The YM2149 upgrade board 
-- ...
+- 2 74HCT86N Exclusive OR gates. **do not buy the 74HC86 (without the T) because this might not work because we have a 3.3v line!**
 - ...
 
 ### for the TOS upgrade board
 - The TOS upgrade board 
-- ...
+- 1 74HCT86N Exclusive OR gate. **do not buy the 74HC86 (without the T) because this might not work because we have a 3.3v line!**
 - ...
