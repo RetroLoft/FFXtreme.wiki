@@ -13,6 +13,8 @@ You can find and order the PCB in the shopping list or [download](https://github
 
 The examples below are made on my Atari 1040STFM motherboard. This motherboard has a Modulator that outputs a kind of TV signal. **Your ST may have the connections on another place!**
 
-> Because there are multiple different ST motherboards you will have find the right places for the connections yourself. The best way to do is to find the schematics that fits the most with your motherboard. 
+> Because there are multiple different ST motherboards you will have to find the right places for the connections yourself. The best way to do is to find the schematics that fits the most with your motherboard. 
 
 Lot of ST schematics can be found [here](https://docs.dev-docs.org/htm/search.php?find=_s). Find your Revision number on your motherboard.
+
+On the schematic find the the video output connector and look for the pins R, G and B and look where these tracks go to. Each part on the motherboard has a number, eg C16 or R35. This number is also visble on your mainboard so that you can find a part to solder a wire on. You can also use a multimeter to see if the part indeed is straight connected to the pin of the Video output port.
