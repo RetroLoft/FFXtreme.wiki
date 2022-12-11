@@ -11,7 +11,7 @@ I personally don't like all kinds of loose wires that quickly look like a pile o
 
 You can find and order the PCB in the shopping list or [download](https://github.com/Fbeen/FFXtreme/wiki/downloads) the Eagle project with the gerber files.
 
-The examples below are made on my Atari 1040STFM motherboard. This motherboard has a Modulator that outputs a kind of TV signal. **Your ST may have the connections on an other place!**
+The examples below are made on my Atari 1040STFM motherboard. This motherboard has a Modulator that outputs a kind of TV signal. **Your ST may have the connections on another place!**
 
 > Because there are multiple different ST motherboards you will have find the right places for the connections yourself. The best way to do is to find the schematics that fits the most with your motherboard. 
 
