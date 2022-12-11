@@ -1,6 +1,12 @@
 # The YM2149 upgrade board
 
- You will need to desolder the YM2149 chip on your motherboard. You will need a desolder station to desolder this chip.
+With this board (in combination with the OSD) you are able to:
+1. switch between mono and stereo sound
+2. Toggle your floppydrives so that you can boot from your external floppydrive.
+3. Reset your ST with the key combinations [Control] + [Alternate] + [R]
+
+## Desoldering the YM2149 chip
+You will need to desolder the YM2149 chip on your motherboard. You will need a desolder station to desolder this chip.
 
 ![desolderstation](https://user-images.githubusercontent.com/2814747/206920590-51ff7fdb-bd17-4a7c-b8ce-49ed289039e1.jpg)
 
