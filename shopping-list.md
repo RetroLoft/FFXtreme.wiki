@@ -22,5 +22,5 @@
 
 ### for the TOS upgrade board
 - The TOS upgrade board 
-- 1 74HCT86N Exclusive OR gate. **do not buy the 74HC86 (without the T) because this might not work because we have a 3.3v line!**
+- 1 74HCT86N Exclusive OR gate. **do not buy the 74HC86 (without the T) because this might not work with our 3.3v lines!**
 - ...
