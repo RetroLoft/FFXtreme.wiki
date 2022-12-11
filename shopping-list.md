@@ -17,7 +17,7 @@
 
 ### for the YM2149 upgrade board 
 - The YM2149 upgrade board 
-- 2 74HCT86N Exclusive OR gates. **do not buy the 74HC86 (without the T) because this might not work because we have a 3.3v line!**
+- 2 74HCT86N Exclusive OR gates. **do not buy the 74HC86 (without the T) because this might not work with our 3.3v lines!**
 - ...
 
 ### for the TOS upgrade board
