@@ -10,4 +10,9 @@
 2. Solder the four potentiometers of 2K5 Ohm on the top of the board
 
 ## Desolder the YM2149 chip
-Open your Atari ST, remove the shields, psu and floppy drive so that you only have the mainboard left. Find the YM2149 chip and double check if you have the right chip. Mine was placed under the floppy drive. I recommend to desolder the chip with two persons. one can hold a normal solder iron on the top side pad while the other uses the desolder iron on the bottom side. On this manner the solder will quickly melt and dissapear into the desolder station without leaving solder in the pads.
+Open your Atari ST, remove the shields, psu and floppy drive so that you only have the mainboard left. Find the YM2149 chip and double check if you have the right chip. Mine was placed under the floppy drive. I recommend to desolder the chip with two persons. one can hold a normal solder iron on the top side pad while the other uses the desolder iron on the bottom side. On this manner the solder will quickly melt and dissapear into the desolder station without leaving solder in the pads. When you finaly got the chip out you can place it into the socket on the YM2149 upgrade board in the same direction as marked on the board (Pin 1 on the right-top corner).
+
+## Solder the YM2149 upgrade board on the mainboard
+**Do not use an IC socket, as the YM2149 upgrade board will be too high to place your floppy drive back!**
+Instead solder the 40 pins into your mainboard keeping the YM2149 in its original direction! Pin 1 on the right-top corner.
+
