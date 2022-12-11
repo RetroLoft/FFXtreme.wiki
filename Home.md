@@ -1,4 +1,4 @@
-# FF Xtreme: On Screen Display for FlashFloppy with adapted hardware and firmware for the Atari ST
+## FF Xtreme: On Screen Display for FlashFloppy with adapted hardware and firmware for the Atari ST
 
 ## Original project page
 This project is a extended version of Keirfs [**FlashFloppy**](https://github.com/keirf/flashfloppy) and [**FF OSD**](https://github.com/keirf/flashfloppy-osd).
