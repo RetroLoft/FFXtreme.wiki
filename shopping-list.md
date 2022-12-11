@@ -15,12 +15,12 @@
 - a 500 ohm potentiometer
 - a double row headers bended 90 degrees
 
-## for the YM2149 upgrade board 
+### for the YM2149 upgrade board 
 - The YM2149 upgrade board 
 - ...
 - ...
 
-## for the TOS upgrade board
+### for the TOS upgrade board
 - The TOS upgrade board 
 - ...
 - ...
