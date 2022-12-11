@@ -18,7 +18,9 @@
 ### for the YM2149 upgrade board 
 - The YM2149 upgrade board 
 - 2 74HCT86N Exclusive OR gates. **do not buy the 74HC86 (without the T) because this might not work with our 3.3v lines!**
-- ...
+- 1 3.5mm female audio jack
+- some female to female Dupont wires
+
 
 ### for the TOS upgrade board
 - The TOS upgrade board 
@@ -29,5 +31,5 @@
 - 1 single row headers bended 90 degrees (1x2 pin)
 - 1 double row headers bended 90 degrees (2x4 pin)
 - 2 capacitors 0.1 pF
-- 1 3.5mm female audio jack
-- some female to female Dupont wires
+- 8 female to female Dupont wires
+- 2 30cm long female-female Dupont wires
