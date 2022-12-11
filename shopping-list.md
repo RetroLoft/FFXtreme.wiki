@@ -29,5 +29,3 @@
 - 1 single row headers bended 90 degrees (1x2 pin)
 - 1 double row headers bended 90 degrees (2x4 pin)
 - 2 capacitors 0.1 pF
-
-- ...
