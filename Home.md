@@ -10,7 +10,7 @@ I have added some extra futures to the firmware as well:
 - Send FlashFloppy output to your Atari ST video display in all three resolutions, monochrome included.
 - Control FlashFloppy via your Atari keyboard (Optional but prefered)
 - Reset your Atari ST from the keyboard (Optional)
-- Toggle intern and extern floppy to be disk A/B so that you are able to boot from your extern floppy drive.
+- Toggle intern and extern floppy to be disk A/B so that you are able to boot from your extern floppy drive. (optional + extra hardware)
 - Switch your TOS roms (optional + extra hardware)
 - Switch between mono and stereo sound (optional + extra hardware)
 
