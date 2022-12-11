@@ -15,3 +15,10 @@ I have added some extra futures to the firmware as well:
 - Switch between mono and stereo sound (optional + extra hardware)
 
 > **_WARNING:_ For this project you will need a desolder tool and some solder experience! All modifications that you make to your computer are at your own risk!**
+
+## steps to take
+To complete this project, at least the first two steps must be completed, after which two optional steps can be taken.
+1. Flashing the STM32f103c8t6
+2. The STM32f103c8t6 wiring
+3. The YM2149 upgrade board (Optional)
+4. The TOS upgrade board (Optional)
