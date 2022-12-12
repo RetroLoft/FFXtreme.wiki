@@ -16,7 +16,7 @@ Open your Atari ST, remove the shields, psu and floppy drive so that you only ha
 
 ## Assembling the YM2149 upgrade board
 
-1. Place the round header pins in a breadboard, lay the pcb over the pins and solder all pins. Make sure that the pins are straight so that they will fit in your Atari st Motherboard. **The pins must be placed at the backside of the pcb!**
+1. Place the round header pins in a breadboard, lay the pcb over the pins and solder all pins. Make sure that the pins are straight so that they will fit in your Atari ST mainboard. **The pins must be placed at the backside of the pcb!**
 2. Solder the four potentiometers of 2K5 Ohm, 2 normal resistors of 1K Ohm and 2 resistors of 3K3 Ohm on the top of the board
 3. Solder the 74HCT86N (Exclusive OR gates) and the two 4066N (analog switches) in the direction as marked on the pcb.
 4.Solder the two connectors with three pins each. Use 90 degrees headers or you won't have enough space left later on
