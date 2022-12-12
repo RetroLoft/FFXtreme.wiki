@@ -28,4 +28,10 @@ The resistors that are needed can be solderd on the pcb.
 You now can connect your USB2TTL device to JP4. Just follow the [Firmware programming](https://github.com/keirf/flashfloppy-osd/wiki/Firmware-Programming) section of Keir Fraser but use the firmware file from this project. [Download firmware](https://github.com/Fbeen/FFXtreme/releases/download/v1.9/FFXtreme-v1.9.zip)
 
 ## Wiring
-Follow the [wiring secion](https://github.com/Fbeen/FFXtreme/wiki/wiring).
+Follow the [wiring secion](https://github.com/Fbeen/FFXtreme/wiki/wiring). Connections are:
+* **VSYN** Vertical sync
+* **CSYN** Horizontal sync
+* **RGB** Red, green or blue
+* **MONO** Monochrome video
+* **KCLK** Monochrome on/off
+* **KBRX** Keyboard RX pin
