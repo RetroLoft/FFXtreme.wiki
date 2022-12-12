@@ -10,3 +10,14 @@ The resistors that are needed can be solderd on the pcb.
 
 > **You have to saw out a little corner from your FlashFloppy board and to desolder the four pins of your display out connector!**
 
+## Assembling the FlashFloppy upgrade board
+1. Solder the four 4K7 resistors R1, R2, R3 and R4 that are placed next to eachother vertically.
+2. Solder the 500 Ohm potentio on R5
+3. Solder a 270 ohm resitor on R6
+4. Solder the diode on D1, be carefull to place it in the right direction!
+5. Solder the two connectors with 20 pins each. Use straight headers and solder the shorter pins.
+6. Solder the connectors JP2, JP4 and JP5 with straight pins
+7. solder the connectors JP1 and JP3 with 90 degrees bended pins
+8. Place the STM32F103C8T6 over the pin rows with the USB connector on the "USB" side as indicated on the pcb and solder all the pins.
+9. Desolder the four pins that connect your FlashFloppy to the Display.
+10. Place the FlashFloppy PCB over the six pins of JP5 and solder them.
