@@ -5,6 +5,8 @@ With this board (in combination with the OSD) you are able to:
 2. Toggle your floppydrives so that you can boot from your external floppydrive.
 3. Reset your ST with the key combinations [Control] + [Alternate] + [R]
 
+[Download TOS upgrade board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/TOS%20upgrade%20board.zip)
+
 ## Desoldering the YM2149 chip
 You will need to desolder the YM2149 chip on your motherboard. You will need a desolder station to desolder this chip.
 
