@@ -11,7 +11,7 @@ The resistors that are needed can be solderd on the pcb.
 > **You have to saw out a little corner from your FlashFloppy board and to desolder the four pins of your display out connector!**
 
 ## Assembling the FlashFloppy upgrade board
-1. Solder the four 4K7 resistors R1, R2, R3 and R4 that are placed next to eachother vertically.
+1. Solder the four 4K7 resistors R1, R2, R3 and R4.
 2. Solder the 500 Ohm potentio on R5
 3. Solder a 270 ohm resitor on R6
 4. Solder the diode on D1, be carefull to place it in the right direction!
