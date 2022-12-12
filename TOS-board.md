@@ -28,7 +28,11 @@ I will not explain how all these programmers work as there is plenty of informat
 ### Preparing the ROM files
 If you wish to create your own ROM files you must follow the next steps:
 1. Download (max) 4 ROMfiles of your choice from the [TOS images collection](http://www.avtandil.narod.ru/tose.html)
-2. From these images you have to separate the low and high bytes into different files. So the first byte goes to the low ROM, the second to the high ROM, the third to the low ROM and so on. There are tools available to split the image files like [Cartman](https://github.com/TzOk83/CartMan) for Windows and [ROMSPLIT.PRG](https://atari.8bitchip.info/astopensw.php) for the Atari ST (or any emulator).
+2. From these images you have to separate the low and high bytes into different files. So the first byte goes to the low ROM, the second to the high ROM, the third to the low ROM and so on. There are tools available to split the image files like [Cartman](https://github.com/TzOk83/CartMan) for Windows and [ROMSPLIT.PRG](https://atari.8bitchip.info/astopensw.php) for the Atari ST (or any emulator). Important is that you end up with 8 files that are 128Kb (131072 bytes) or less and that you know which file is which TOS and high or low.
+3. If the files are smaller then the 128Kb you will have to append zero bytes at the end of the file and make them exactly 128Kb each. You might be able to do this with a **Hex editor**.
+4. Now you need to join the four LO files together to one 512Kb romfile. Do the same for the HI files in the same sequence.
+5. Flash the two 512Kb files to your SST39SF040 ROMs and mark them with HI and LO with a permanent marker.
+6. Place the Romfiles in their sockets.
 
 ## Wiring
 Follow the [wiring secion](https://github.com/Fbeen/FFXtreme/wiki/wiring). Connections are:
