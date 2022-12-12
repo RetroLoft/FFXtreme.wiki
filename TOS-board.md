@@ -21,6 +21,8 @@ With this board you are able to:
 10. Place the TOS upgrade board into the mainboard LO-0 pads. Don't place the board upside down! (See images)
 11. Solder the TOS upgrade board on the mainboard. Solder eight wires from the D0 .. D8 pads at the HI-0 ROM position (See images)
 
+> **If you have six TOS ROMS on your mainboard (not counting sockets) then you must change the solder jumpers on the mainboard.**
+
 ## Flashing the TOS roms
 To flash the ROMs you will need a programmer like for example the TL866II Programmer. If you dont want to sell one you can possibly make one with an Arduino. Search on [arduino parallel eeprom programmer](https://www.google.com/search?q=arduino+parallel+eeprom+programmer).
 I will not explain how all these programmers work as there is plenty of information about them.
