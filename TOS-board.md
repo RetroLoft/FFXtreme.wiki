@@ -8,7 +8,7 @@ With this board you are able to:
 
 > **You will need a programmer to program your EEPROMs**
 
-[Download the TOS upgrade board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/wiki/TOS-board)
+[Download the TOS upgrade board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/TOS%20upgrade%20board.zip)
 
 ## Assembling the TOS upgrade board
 1. Solder the four 4K7 resistors R1, R2, R3 and R4.
