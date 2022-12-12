@@ -8,5 +8,5 @@ With this board you are able to:
 
 The resistors that are needed can be solderd on the pcb. 
 
-> **You have to saw out a little corner from your FlashFloppy board!**
+> **You have to saw out a little corner from your FlashFloppy board and to desolder the four pins of your display out connector!**
 
