@@ -26,6 +26,8 @@ To flash the ROMs you will need a programmer like for example the TL866II Progra
 I will not explain how all these programmers work as there is plenty of information about them.
 
 ### Preparing the ROM files
+![roms](https://user-images.githubusercontent.com/2814747/207152351-fee0d913-3e21-42f8-8ad7-576042670dbb.jpg)
+
 If you wish to create your own ROM files you must follow the next steps:
 1. Download (max) 4 ROMfiles of your choice from the [TOS images collection](http://www.avtandil.narod.ru/tose.html)
 2. From these images you have to separate the low and high bytes into different files. So the first byte goes to the low ROM, the second to the high ROM, the third to the low ROM and so on. There are tools available to split the image files like [Cartman](https://github.com/TzOk83/CartMan) for Windows and [ROMSPLIT.PRG](https://atari.8bitchip.info/astopensw.php) for the Atari ST (or any emulator). Important is that you end up with 8 files that are 128Kb (131072 bytes) or less and that you know which file is which TOS and high or low.
