@@ -32,7 +32,7 @@ If you wish to create your own ROM files you must follow the next steps:
 3. If the files are smaller then the 128Kb you will have to append zero bytes at the end of the file and make them exactly 128Kb each. You might be able to do this with a **Hex editor**.
 4. Now you need to join the four LO files together to one 512Kb romfile. Do the same for the HI files in the same sequence.
 5. Flash the two 512Kb files to your SST39SF040 ROMs and mark them with HI and LO with a permanent marker.
-6. Place the Romfiles in their sockets.
+6. Place the Romfiles in their sockets, LO on LO and HI on HI.
 
 ## Wiring
 Follow the [wiring secion](https://github.com/Fbeen/FFXtreme/wiki/wiring). Connections are:
