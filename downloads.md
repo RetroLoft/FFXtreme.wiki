@@ -9,5 +9,5 @@
 
 ### Hardware
 * [FlashFloppy upgrade board Eagle files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/FlashFloppy%20board.zip)
-* [TOS upgrade board Eagle files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/TOS%20upgrade%20board.zip)
 * [YM2149 upgrade board Eagle files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/YM2149%20upgrade%20board.zip)
+* [TOS upgrade board Eagle files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/TOS%20upgrade%20board.zip)
