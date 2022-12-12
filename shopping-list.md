@@ -10,10 +10,11 @@
 
 ## Optional parts
 
-### for the custom pcb:
-- The custom pcb
+### for the FlashFloppy upgrade board:
+- The  FlashFloppy upgrade board PCB
 - 1 500 ohm potentiometer
 - 1 double row headers bended 90 degrees
+- 1 single row headers straight
 
 ### for the YM2149 upgrade board 
 - The YM2149 upgrade board 
