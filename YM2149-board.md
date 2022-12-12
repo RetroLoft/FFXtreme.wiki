@@ -19,11 +19,17 @@ Open your Atari ST, remove the shields, psu and floppy drive so that you only ha
 3. Solder the 74HCT86N (Exclusive OR gates) and the two 4066N (analog switches) in the direction as marked on the pcb.
 4.Solder the two connectors with three pins each. Use 90 degrees headers or you won't have enough space left later on
 5. Solder the 40 pin IC socket and place the YM2149 into the socket.
-6. Solder three Dupont female cables on the 3.5mm audio jack plug (see image)
+6. Solder three Dupont female cables on the 3.5mm audio jack plug (see image) with GND in the middle and plug it on the "audio out" port.
 
 ![audiocable](https://user-images.githubusercontent.com/2814747/207039757-99e5655e-82a0-4b20-933d-b87af0252cb7.png)
 
 ## Solder the YM2149 upgrade board on the mainboard
 **Do not use an IC socket, as the YM2149 upgrade board will be too high to place your floppy drive back!**
 Instead solder the 40 pins into your mainboard keeping the YM2149 in its original direction! Pin 1 on the right-top corner.
+
+## Wiring it up
+Connect three wires to the FlashFloppy upgrade board / STM32F103C8T6:
+* Boot Order to **C13/BOOT**
+* Reset to **B3/KBDAT**
+* Stereo/mono to **B0/SOUND**
 
