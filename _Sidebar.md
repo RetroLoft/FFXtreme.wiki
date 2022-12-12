@@ -1,7 +1,7 @@
 ### Wiki Content
 * [Homepage](https://github.com/Fbeen/FFXtreme/wiki)
 * [Firmware Programming](https://github.com/Fbeen/FFXtreme/wiki/firmware)
-* [Wiring](https://github.com/Fbeen/FFXtreme/wiki/wiring)
+* [Wiring the ST mainboard](https://github.com/Fbeen/FFXtreme/wiki/wiring)
 * [FlashFloppy upgrade board](https://github.com/Fbeen/FFXtreme/wiki/FlashFLoppy-upgrade-board)
 * [YM2149 upgrade board](https://github.com/Fbeen/FFXtreme/wiki/YM2149-board)
 * [TOS upgrade board](https://github.com/Fbeen/FFXtreme/wiki/TOS-board)
