@@ -18,7 +18,7 @@ The examples below are made on my Atari 1040STFM motherboard. This motherboard h
 
 ![modulator](https://user-images.githubusercontent.com/2814747/206925502-0fc87af2-1e22-40cd-94ea-503a5f9ab675.jpg)
 
-> Because there are multiple different ST motherboards you will have to find the right places for the connections yourself. The best way to do is to find the schematics that fits the most with your motherboard. 
+> **Because there are multiple different ST motherboards you will have to find the right places for the connections yourself. The best way to do is to find the schematics that fits the most with your motherboard.**
 
 Lot of ST schematics can be found [here](https://docs.dev-docs.org/htm/search.php?find=_s). Find your Revision number on your motherboard.
 
