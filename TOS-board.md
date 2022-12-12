@@ -1,7 +1,7 @@
 # The TOS upgrade board
 
 With this board you are able to:
-* use four different TOS versions on your Atari ST. (e.g. TOS 1.0, 1.2 and 1.4 plus EmuTos)
+* use four different TOS versions on your Atari ST. (e.g. TOS 1.00, 1.02 and 1.04 plus EmuTos)
 * choose the TOS version from your keyboard with [Control][Alternate] and [F1]..[F4]
 
 > **You have to desolder two TOS roms or ROM sockets from your mainboard!**
