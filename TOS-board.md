@@ -22,7 +22,13 @@ With this board you are able to:
 11. Solder the TOS upgrade board on the mainboard. Solder eight wires from the D0 .. D8 pads at the HI-0 ROM position (See images)
 
 ## Flashing the TOS roms
-You now can connect your USB2TTL device to JP4. Just follow the [Firmware programming](https://github.com/keirf/flashfloppy-osd/wiki/Firmware-Programming) section of Keir Fraser but use the firmware file from this project. [Download firmware](https://github.com/Fbeen/FFXtreme/releases/download/v1.9/FFXtreme-v1.9.zip)
+To flash the ROMs you will need a programmer like for example the TL866II Programmer. If you dont want to sell one you can possibly make one with an Arduino. Search on [arduino parallel eeprom programmer](https://www.google.com/search?q=arduino+parallel+eeprom+programmer).
+I will not explain how all these programmers work as there is plenty of information about them.
+
+### Preparing the ROM files
+If you wish to create your own ROM files you must follow the next steps:
+1. Download (max) 4 ROMfiles of your choice from the [TOS images collection](http://www.avtandil.narod.ru/tose.html)
+2. From these images you have to separate the low and high bytes into different files. So the first byte goes to the low ROM, the second to the high ROM, the third to the low ROM and so on. There are tools available to split the image files like [Cartman](https://github.com/TzOk83/CartMan) for Windows and [ROMSPLIT.PRG](https://atari.8bitchip.info/astopensw.php) for the Atari ST (or any emulator).
 
 ## Wiring
 Follow the [wiring secion](https://github.com/Fbeen/FFXtreme/wiki/wiring). Connections are:
