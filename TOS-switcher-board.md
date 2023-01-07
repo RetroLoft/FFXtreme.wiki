@@ -8,7 +8,7 @@ With this board you are able to:
 
 > **You will need a programmer to program your EEPROMs**
 
-[Download the TOS upgrade board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/TOS%20upgrade%20board.zip)
+[Download the TOS switcher board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/Atari%20ST%20TOS%20switcher.zip)
 
 ![tos board unsolderd](https://user-images.githubusercontent.com/2814747/211159696-06653462-ffce-44f7-84f2-165441c00b75.jpg)
 
