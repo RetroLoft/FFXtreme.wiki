@@ -10,6 +10,8 @@ With this board you are able to:
 
 [Download the TOS upgrade board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/TOS%20upgrade%20board.zip)
 
+![tos board unsolderd](https://user-images.githubusercontent.com/2814747/211159696-06653462-ffce-44f7-84f2-165441c00b75.jpg)
+
 ## Assembling the TOS switcher board
 1. Place the round header pins in a breadboard, lay the pcb over the pins and solder all pins. Make sure that the pins are straight so that they will fit in your Atari ST mainboard. The pins must be placed at the backside of the pcb!
 3. Solder the 74HCT86N in the right direction as indicated.
@@ -21,6 +23,7 @@ With this board you are able to:
 10. Place the TOS upgrade board into the mainboard LO-0 pads. Don't place the board upside down! (See images)
 11. Solder the TOS upgrade board on the mainboard. Solder eight wires from the D0 .. D8 pads at the HI-0 ROM position (See images)
 
+![tos board](https://user-images.githubusercontent.com/2814747/211159727-3e4b99cf-2a6a-46e4-8b09-674424dfea9d.jpg)
 > **If you have six TOS ROMS on your mainboard (not counting sockets) then you must change the solder jumpers on the mainboard. Desolder the three 256K jumpers and solder the three 1M jumpers. (256K stands for 256 Kbit which is 32 Kbyte and 1M stands for 1 Mbit which is 128 Kbyte)**
 
 ## Flashing the TOS roms
