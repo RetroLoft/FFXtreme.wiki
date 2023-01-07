@@ -42,4 +42,4 @@ Optional:
 * **ROMH** To the TOS switcher board
 * **BOOT** To the YM2149 expansion board
 * **SOUND** To the YM2149 expansion board
-* **RESET** To the YM2149 expansion board **or** the reset line of the ST
+* **RESET** To the YM2149 expansion board **OR** to the reset line of the ST
