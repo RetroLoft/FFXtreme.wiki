@@ -13,7 +13,7 @@ The resistors that are needed can be solderd on the pcb.
 ![FlashFloppy unsolderd](https://user-images.githubusercontent.com/2814747/211158480-ba778c7f-beaa-4b69-a9e3-c02242178923.jpg)
 
 
-## Assembling the FlashFloppy upgrade board
+## Assembling the FlashFloppy expansion board
 1. Solder the two 4K7 and 10K resistors R1, R2, and R3.
 2. Solder the 500 Ohm potentiometer on R5
 3. Solder the two connectors with 20 pins each. Use straight headers and solder the shorter pins.
@@ -36,4 +36,10 @@ Follow the [wiring secion](https://github.com/Fbeen/FFXtreme/wiki/wiring). Conne
 * **MONO** Monochrome video
 * **M ON** Monochrome on/off
 * **KBRX** Keyboard RX pin
+
+Optional:
 * **RESET** Reset line of the ST
+* **ROML** To the TOS switcher board
+* **ROMH** To the TOS switcher board
+* **BOOT** To the YM2149 expansion board
+* **SOUND** To the YM2149 expansion board
