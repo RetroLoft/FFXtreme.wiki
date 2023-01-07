@@ -38,8 +38,8 @@ Follow the [wiring secion](https://github.com/Fbeen/FFXtreme/wiki/wiring). Conne
 * **KBRX** Keyboard RX pin
 
 Optional:
-* **ROML** To the TOS switcher board
-* **ROMH** To the TOS switcher board
-* **BOOT** To the YM2149 expansion board
-* **SOUND** To the YM2149 expansion board
-* **RESET** To the YM2149 expansion board **OR** to the reset line of the ST
+* **ROML** to the TOS switcher board
+* **ROMH** to the TOS switcher board
+* **BOOT** to the YM2149 expansion board
+* **SOUND** to the YM2149 expansion board
+* **RESET** to the YM2149 expansion board **OR** to the reset line of the ST
