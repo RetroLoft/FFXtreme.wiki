@@ -17,11 +17,12 @@ With this board you are able to:
 3. Solder the 74HCT86N in the right direction as indicated.
 4. Solder the two 32 pin sockets for the EEPROM HI and EEPROM LO.
 5. Solder the 2x4 (D8-D15) connector with 90 degrees bended pins
-7. Solder the 1x2 (RS0-RS1) connector with 90 degrees bended pins
-2. Solder the two 0.1 pF capacitors C1 and C2.
-9. Desolder the IC sockets or ROMs HI-0 and LO-0 from your Atari ST mainboard.
-10. Place the TOS upgrade board into the mainboard LO-0 pads. Don't place the board upside down! (See images)
-11. Solder the TOS upgrade board on the mainboard. Solder eight wires from the D0 .. D8 pads at the HI-0 ROM position (See images)
+7. Solder the 1x3 (RS0-RS1-rw) connector with 90 degrees bended pins
+8. Solder the three normal resistors of 10K Ohm on the top of the board
+9. Solder the two 0.1 pF capacitors C1 and C2.
+10. Desolder the IC sockets or ROMs HI-0 and LO-0 from your Atari ST mainboard.
+11. Place the TOS upgrade board into the mainboard LO-0 pads. Don't place the board upside down! (See images)
+12. Solder the TOS upgrade board on the mainboard. Solder eight wires from the D0 .. D8 pads at the HI-0 ROM position (See images)
 
 ![tos board](https://user-images.githubusercontent.com/2814747/211159727-3e4b99cf-2a6a-46e4-8b09-674424dfea9d.jpg)
 > **If you have six TOS ROMS on your mainboard (not counting sockets) then you must change the solder jumpers on the mainboard. Desolder the three 256K jumpers and solder the three 1M jumpers. (256K stands for 256 Kbit which is 32 Kbyte and 1M stands for 1 Mbit which is 128 Kbyte)**
