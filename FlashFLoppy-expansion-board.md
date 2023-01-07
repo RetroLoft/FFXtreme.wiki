@@ -8,7 +8,7 @@ With this board you are able to:
 
 The resistors that are needed can be solderd on the pcb. 
 
-[Download FlashFloppy upgrade board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/FlashFloppy%20board.zip)
+[Download FlashFloppy expansion board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/FlashFloppy%20expansion.zip)
 
 ![FlashFloppy unsolderd](https://user-images.githubusercontent.com/2814747/211158480-ba778c7f-beaa-4b69-a9e3-c02242178923.jpg)
 
