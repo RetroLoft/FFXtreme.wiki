@@ -1,4 +1,4 @@
-# The TOS upgrade board
+# The TOS switcher board
 
 With this board you are able to:
 * use four different TOS versions on your Atari ST. (e.g. TOS 1.0, 1.02 and 1.04 plus EmuTos)
