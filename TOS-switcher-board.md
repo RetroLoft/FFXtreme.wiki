@@ -10,7 +10,7 @@ With this board you are able to:
 
 [Download the TOS upgrade board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/TOS%20upgrade%20board.zip)
 
-## Assembling the TOS upgrade board
+## Assembling the TOS switcher board
 1. Place the round header pins in a breadboard, lay the pcb over the pins and solder all pins. Make sure that the pins are straight so that they will fit in your Atari ST mainboard. The pins must be placed at the backside of the pcb!
 3. Solder the 74HCT86N in the right direction as indicated.
 4. Solder the two 32 pin sockets for the EEPROM HI and EEPROM LO.
