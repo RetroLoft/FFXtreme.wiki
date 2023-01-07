@@ -17,7 +17,7 @@ With this board you are able to:
 3. Solder the 74HCT86N in the right direction as indicated.
 4. Solder the two 32 pin sockets for the EEPROM HI and EEPROM LO.
 5. Solder the 2x4 (D8-D15) connector with 90 degrees bended pins
-7. Solder the 1x3 (RS0-RS1-rw) connector with 90 degrees bended pins
+7. Solder the 1x3 (RS0-RS1-RW) connector with 90 degrees bended pins
 8. Solder the three normal resistors of 10K Ohm on the top of the board
 9. Solder the two 0.1 pF capacitors C1 and C2.
 10. Desolder the IC sockets or ROMs HI-0 and LO-0 from your Atari ST mainboard.
