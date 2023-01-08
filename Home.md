@@ -24,4 +24,4 @@ To complete this project, at least the first two steps must be completed, after 
 1. [Programming the STM32f103c8t6](https://github.com/Fbeen/FFXtreme/wiki/firmware)
 2. [Wiring the STM32f103c8t6 to the mainboard](https://github.com/Fbeen/FFXtreme/wiki/wiring)
 3. [The YM2149 upgrade board](https://github.com/Fbeen/FFXtreme/wiki/YM2149-board) (Optional)
-4. [The TOS upgrade board](https://github.com/Fbeen/FFXtreme/wiki/TOS-board) (Optional)
+4. [The TOS switcher board](https://github.com/Fbeen/FFXtreme/wiki/TOS-switcher-board) (Optional)
