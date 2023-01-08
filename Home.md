@@ -17,7 +17,7 @@ I have added some extra futures to the firmware as well:
 > **_WARNING:_ For this project you will need a desolder tool and some solder experience! All modifications that you make to your computer are at your own risk!**
 
 ## Demo video
-[![youtube](https://user-images.githubusercontent.com/2814747/211155171-bc639b24-a388-4f82-a549-2daf706933e2.jpg)](https://youtu.be/NW0s75JYtxM)
+[![youtube](https://user-images.githubusercontent.com/2814747/211155171-bc639b24-a388-4f82-a549-2daf706933e2.jpg)](https://youtu.be/2rItDM706Do)
 
 ## steps to take
 To complete this project, at least the first two steps must be completed, after which two optional steps can be taken.
