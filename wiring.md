@@ -9,7 +9,7 @@ Just follow the guide on [Hardware connections](https://github.com/keirf/flashfl
 ## option 2: Connections with the FlashFloppy upgrade board.
 I personally don't like all kinds of loose wires that quickly look like a pile of spaghetti. That's why i have designed a small pcb that has just one connector with 8 pins allowing you to use a 2x4 "Dupont" connector. To place the STM32 board on top of the pcb i had just not enough space in the FlashFloppy drive so i saw a small corner out of the FlashFloppy PCB. 
 
-You can find and order the PCB in the shopping list or [download](https://github.com/Fbeen/FFXtreme/wiki/downloads) the Eagle project with the gerber files.
+You can find and order the PCB in the shopping list or [download](https://github.com/RetroLoft/FFXtreme/wiki/downloads) the Eagle project with the gerber files.
 
 
 

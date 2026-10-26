@@ -8,7 +8,7 @@ With this board you are able to:
 
 > **You will need a programmer to program your EEPROMs**
 
-[Download the TOS switcher board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/Atari%20ST%20TOS%20switcher.zip)
+[Download the TOS switcher board Eagle and Gerber files](https://github.com/RetroLoft/FFXtreme/raw/master/hardware/Atari%20ST%20TOS%20switcher.zip)
 
 ![tos board unsolderd](https://user-images.githubusercontent.com/2814747/211159696-06653462-ffce-44f7-84f2-165441c00b75.jpg)
 
@@ -43,6 +43,6 @@ If you wish to create your own ROM files you must follow the next steps:
 6. Place the Romfiles in their sockets, LO on EEPROM_LO and HI on EEPROM_HI.
 
 ## Wiring
-Follow the [wiring secion](https://github.com/Fbeen/FFXtreme/wiki/wiring). Connections are:
+Follow the [wiring secion](https://github.com/RetroLoft/FFXtreme/wiki/wiring). Connections are:
 * **ROML** to RS0
 * **ROMH** to RS1

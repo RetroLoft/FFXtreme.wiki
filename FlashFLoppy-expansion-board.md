@@ -8,7 +8,7 @@ With this board you are able to:
 
 The resistors that are needed can be solderd on the pcb. 
 
-[Download FlashFloppy expansion board Eagle and Gerber files](https://github.com/Fbeen/FFXtreme/raw/master/hardware/FlashFloppy%20expansion.zip)
+[Download FlashFloppy expansion board Eagle and Gerber files](https://github.com/RetroLoft/FFXtreme/raw/master/hardware/FlashFloppy%20expansion.zip)
 
 ![FlashFloppy unsolderd](https://user-images.githubusercontent.com/2814747/211158480-ba778c7f-beaa-4b69-a9e3-c02242178923.jpg)
 
@@ -26,10 +26,10 @@ The resistors that are needed can be solderd on the pcb.
 ![FlashFloppy](https://user-images.githubusercontent.com/2814747/211158550-52ada2a0-e963-45b2-ba3e-ab2b9be9c097.jpg)
 
 ## Programming the STM32F103C8T6 
-You now can connect your USB2TTL device to JP4. Just follow the [Firmware programming](https://github.com/keirf/flashfloppy-osd/wiki/Firmware-Programming) section of Keir Fraser but use the firmware file from this project. [Download firmware](https://github.com/Fbeen/FFXtreme/releases/download/v1.9/FFXtreme-v1.9.zip)
+You now can connect your USB2TTL device to JP4. Just follow the [Firmware programming](https://github.com/keirf/flashfloppy-osd/wiki/Firmware-Programming) section of Keir Fraser but use the firmware file from this project. [Download firmware](https://github.com/RetroLoft/FFXtreme/releases/latest)
 
 ## Wiring
-Follow the [wiring secion](https://github.com/Fbeen/FFXtreme/wiki/wiring). Connections are:
+Follow the [wiring secion](https://github.com/RetroLoft/FFXtreme/wiki/wiring). Connections are:
 * **VSYN** Vertical sync
 * **CSYN** Horizontal sync
 * **RGB** Red, green or blue

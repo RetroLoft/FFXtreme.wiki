@@ -21,7 +21,7 @@ I have added some extra futures to the firmware as well:
 
 ## steps to take
 To complete this project, at least the first two steps must be completed, after which two optional steps can be taken.
-1. [Programming the STM32f103c8t6](https://github.com/Fbeen/FFXtreme/wiki/firmware)
-2. [Wiring the STM32f103c8t6 to the mainboard](https://github.com/Fbeen/FFXtreme/wiki/wiring)
-3. [The YM2149 expansion board](https://github.com/Fbeen/FFXtreme/wiki/YM2149-expansion-board) (Optional)
-4. [The TOS switcher board](https://github.com/Fbeen/FFXtreme/wiki/TOS-switcher-board) (Optional)
+1. [Programming the STM32f103c8t6](https://github.com/RetroLoft/FFXtreme/wiki/firmware)
+2. [Wiring the STM32f103c8t6 to the mainboard](https://github.com/RetroLoft/FFXtreme/wiki/wiring)
+3. [The YM2149 expansion board](https://github.com/RetroLoft/FFXtreme/wiki/YM2149-expansion-board) (Optional)
+4. [The TOS switcher board](https://github.com/RetroLoft/FFXtreme/wiki/TOS-switcher-board) (Optional)
