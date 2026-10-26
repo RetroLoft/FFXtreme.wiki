@@ -3,7 +3,7 @@
 With this board (in combination with the OSD) you are able to:
 1. switch between mono and stereo sound
 2. Toggle your floppydrives so that you can boot from your external floppydrive.
-3. Reset your ST with the key combinations [Control] + [Alternate] + [R]
+3. Reset your ST with the key combination [Control] + [Alternate] + [Delete]
 
 [Download YM2149 expansion board Eagle and Gerber files](https://github.com/RetroLoft/FFXtreme/raw/master/hardware/Atari%20ST%20YM2149%20expansion.zip)
 
